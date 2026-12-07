@@ -156,6 +156,121 @@ button { font: inherit; }
  .s-converse {width:60px; top:350px; right:-5px;}
  .paper {padding:27px 22px;}
  .paper p {line-height:1.8;}
+  /* DESKTOP: stickers stay along the outer edges */
+.s-cassette {
+  width: 100px;
+  top: 30px;
+  left: -48px;
+}
+
+.s-snoopy {
+  width: 105px;
+  top: 160px;
+  right: -48px;
+}
+
+.s-star {
+  width: 65px;
+  top: 430px;
+  left: -38px;
+}
+
+.s-headphones {
+  width: 95px;
+  top: 700px;
+  left: -48px;
+}
+
+.s-guitar {
+  width: 85px;
+  top: 950px;
+  right: -45px;
+}
+
+.s-bow {
+  width: 70px;
+  top: 1150px;
+  left: -40px;
+}
+
+.s-catguitar {
+  width: 95px;
+  top: 1400px;
+  right: -48px;
+}
+
+.s-camera {
+  width: 75px;
+  top: 560px;
+  right: -38px;
+}
+
+.s-converse {
+  width: 70px;
+  top: 300px;
+  right: -38px;
+}
+
+/* PHONE: smaller stickers, pushed further towards the edges */
+@media (max-width: 700px) {
+  .sticker {
+    opacity: .85;
+  }
+
+  .s-cassette {
+    width: 55px;
+    top: 35px;
+    left: -20px;
+  }
+
+  .s-snoopy {
+    width: 58px;
+    top: 170px;
+    right: -20px;
+  }
+
+  .s-star {
+    width: 42px;
+    top: 430px;
+    left: -17px;
+  }
+
+  .s-headphones {
+    width: 52px;
+    top: 700px;
+    left: -20px;
+  }
+
+  .s-guitar {
+    width: 48px;
+    top: 950px;
+    right: -18px;
+  }
+
+  .s-bow {
+    width: 42px;
+    top: 1150px;
+    left: -17px;
+  }
+
+  .s-catguitar {
+    width: 55px;
+    top: 1400px;
+    right: -20px;
+  }
+
+  .s-camera {
+    width: 45px;
+    top: 560px;
+    right: -17px;
+  }
+
+  .s-converse {
+    width: 42px;
+    top: 300px;
+    right: -17px;
+  }
+}
 }
 </style>
 </head>
@@ -201,7 +316,7 @@ button { font: inherit; }
     </article>
 
     <div class="meme-polaroid">
-      <img src="favorite-cat-meme.jpg" alt="Your favourite cat meme">
+      <img src="favorite-cat-meme.png" alt="Your favourite cat meme">
       <span>you &lt;3</span>
     </div>
     <div class="footer-note">end of letter · don't forget to smile ♡</div>
